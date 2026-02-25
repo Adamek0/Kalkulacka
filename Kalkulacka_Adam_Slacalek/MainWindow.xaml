@@ -1,0 +1,23 @@
+﻿<Window x:Class="Kalkulacka_Adam_Slacalek.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Kalkulačka – Adam Slačálek" Height="500" Width="400" 
+        Background="White" Name="MyWindow">
+    <Grid Margin="20">
+        <StackPanel HorizontalAlignment="Center" Width="300">
+            <TextBlock Text="Číslo 1" FontWeight="Bold" FontSize="16" Margin="0,10,0,5"/>
+            <TextBox Name="input1" FontSize="18" Padding="5"/>
+            <TextBlock Text="Číslo 2" FontWeight="Bold" FontSize="16" Margin="0,10,0,5"/>
+            <TextBox Name="input2" FontSize="18" Padding="5"/>
+            <TextBlock Text="Výsledek" FontWeight="Bold" FontSize="16" Margin="0,20,0,5"/>
+            <TextBox Name="Vysledek" FontSize="20" FontWeight="Bold" IsReadOnly="True" Background="#F0F0F0" Padding="5"/>
+            <UniformGrid Columns="2" Margin="0,20,0,0">
+                <Button Name="btnPlus" Content="+" Margin="5" Height="40" FontSize="20" Background="#E1E1E1" Click="Operace_Click"/>
+                <Button Name="btnMinus" Content="-" Margin="5" Height="40" FontSize="20" Background="#E1E1E1" Click="Operace_Click"/>
+                <Button Name="btnKrat" Content="*" Margin="5" Height="40" FontSize="20" Background="#E1E1E1" Click="Operace_Click"/>
+                <Button Name="btnDeleno" Content="/" Margin="5" Height="40" FontSize="20" Background="#E1E1E1" Click="Operace_Click"/>
+            </UniformGrid>
+            <Button Name="resetBtn" Content="Reset" Margin="5,20,5,0" Height="40" FontSize="16" Background="#FFCCCC" Click="Reset_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
